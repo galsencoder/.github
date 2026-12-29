@@ -1,0 +1,24 @@
+name: Signaler un problème
+description: Une consigne peu claire, une correction qui se trompe, une faute.
+title: "Problème : "
+labels: ["bug"]
+body:
+  - type: input
+    id: etape
+    attributes:
+      label: L'étape concernée
+      placeholder: "Étape 3"
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Ce qui se passe
+      description: Copiez le message affiché si vous le pouvez, mais pas la solution de l'étape.
+    validations:
+      required: true
+  - type: dropdown
+    id: endroit
+    attributes:
+      label: Où travaillez-vous ?
+      options:
+        - Dans le navigateur, avec Codespaces
+        - Sur mon ordinateur
